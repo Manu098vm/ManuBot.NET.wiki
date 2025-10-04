@@ -60,7 +60,7 @@ For best use of ManuBot.NET, we recommend a clean installation of Atmosphère on
    - **Dark** – Uses the Windows 11 Dark Mode color palette
 
    - **System** – Switches between Light and Dark based on your Windows OS settings (Windows 11 only)
-* Dark Mode also works on Windows 10. Older Windows versions are untested.**
+* Dark Mode also works on Windows 10. Older Windows versions are untested.
 
 ## In-Game Requirements  
 Ensure the game is set up correctly:  
