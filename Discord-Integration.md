@@ -116,6 +116,7 @@ These settings whitelist specific Discord channels by ID for commands and loggin
 	
 ### Embed Settings
 ![embed](https://github.com/user-attachments/assets/7a4347fe-79c0-4090-a85f-ddf33d5ab912)
+
 These settings are for showing an embed to display trade requests.
 - **UseTradeEmbeds**: Toggles whether to display trade embeds for Discord trade requests. Set to None to disable embeds. ``TradeInitialize`` shows the embed when a user requests a Pokemon, while ``TradeComplete`` shows it only when the user completes the trade.
 - **ForceEmbedLanguage**: Uses the PKM's language for the embed if set to None. Forces the selected language if one is specified.
