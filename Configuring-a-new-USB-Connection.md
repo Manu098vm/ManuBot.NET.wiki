@@ -47,4 +47,4 @@ No, various USB-A to USB-C adapters will not work. Native ports and compatible p
 
 # I have read all of this, but nothing is working.  
 - If these still don't resolve your issue, come to our discord channels linked at the bottom of the [Troubleshooting guide](https://github.com/Manu098vm/ManuBot.NET/wiki/Troubleshooting). Please show the results of the above steps when asking for help. This means show photos/screenshots, not only tell us in text that everything is right.
-- If the problem is that your Wi-fi connection is unstable, consider [USB-Botbase](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection).
+- If the problem is that your Wi-fi connection is unstable, consider [USB-Botbase](https://github.com/Manu098vm/ManuBot.NET/wiki/Configuring-a-new-USB-Connection).
