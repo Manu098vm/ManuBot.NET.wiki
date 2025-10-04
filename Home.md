@@ -1,4 +1,4 @@
-**NB: This wiki is a mirror of the official SysBot.NET wiki. The only changes are related to differences in functionalities or exclusive features of this fork. I take no credit for writing the wiki. Credits go to the authors of the original SysBot.NET repository.**.
+**NB: This wiki is a mirror of the official SysBot.NET wiki. The only changes are related to differences in functionalities or exclusive features of this fork. I take no credit for writing the wiki. Credits go to the authors of the original SysBot.NET repository.**
 
 **If you find any typos, broken links, or other issues, please report them on the [Manu's Lair](https://discord.gg/yWveAjKbKt) discord server!**
 
