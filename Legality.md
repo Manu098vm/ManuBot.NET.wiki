@@ -42,3 +42,4 @@ These settings control how Auto-Legality Mod (ALM) generates Pokémon. Basic rul
    * **Timeout**: Maximum time in seconds to spend generating from a Showdown set before canceling. This prevents difficult sets from freezing the bot. Default time is 15 seconds.
    * **ResetHOMETracker**: Zero out HOME trackers for cloned and user-requested PKM files. It is recommended to leave this disabled to avoid creating invalid HOME data.
    * **ForceTradePartnerDetails**: Override Pokémon OT info with trade partner OT details also for non-native Pokemon or version-exclusive Pokemon. Ignored if `UseTradePartnerDetails` in [Trade Settings](https://github.com/Manu098vm/ManuBot.NET/wiki/Link-Trade#operation-through-discordtwitch) is set to `False`.
+   * **CheckWordFilter**: Checks player given Nicknames and Trainer Names for profanity. Bad words will be flagged using the appropriate console's lists.
